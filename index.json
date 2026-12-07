@@ -1,0 +1,74 @@
+[
+  {
+    "name": "开心",
+    "file": "stickers/happy.png"
+  },
+  {
+    "name": "加油",
+    "file": "stickers/cheer.png"
+  },
+  {
+    "name": "抱抱",
+    "file": "stickers/hug.png"
+  },
+  {
+    "name": "疑惑",
+    "file": "stickers/confused.png"
+  },
+  {
+    "name": "赌气",
+    "file": "stickers/angry.png"
+  },
+  {
+    "name": "晚安",
+    "file": "stickers/goodnight.png"
+  },
+  {
+    "name": "尴尬",
+    "file": "stickers/awkward.png"
+  },
+  {
+    "name": "得意",
+    "file": "stickers/smug.png"
+  },
+  {
+    "name": "震惊",
+    "file": "stickers/shocked.png"
+  },
+  {
+    "name": "哭哭",
+    "file": "stickers/cry.png"
+  },
+  {
+    "name": "嘴硬但委屈",
+    "file": "stickers/tsundere.png"
+  },
+  {
+    "name": "不想干了",
+    "file": "stickers/tired.png"
+  },
+  {
+    "name": "收到",
+    "file": "stickers/roger.png"
+  },
+  {
+    "name": "开心（半身）",
+    "file": "stickers/happy_alt.png"
+  },
+  {
+    "name": "疑惑（半身）",
+    "file": "stickers/confused_alt.png"
+  },
+  {
+    "name": "委屈",
+    "file": "stickers/pout.png"
+  },
+  {
+    "name": "得意（半身）",
+    "file": "stickers/smug_alt.png"
+  },
+  {
+    "name": "困困",
+    "file": "stickers/sleepy.png"
+  }
+]
