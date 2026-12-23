@@ -70,5 +70,13 @@
   {
     "name": "困困",
     "file": "stickers/sleepy.png"
+  },
+  {
+    "name": "思考",
+    "file": "stickers/thinking.png"
+  },
+  {
+    "name": "害羞",
+    "file": "stickers/shy.png"
   }
 ]
