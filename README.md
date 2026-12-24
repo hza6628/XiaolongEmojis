@@ -1,7 +1,8 @@
 # XiaolongEmojis · 小龙原创表情包
 
-V2 采用小龙的银白龙娘原设脸型：9 张 512×512 透明 PNG。原有表情直链继续可用；有对应新版的已切换，其余保留 V1 作补充。
+V2 采用小龙的银白龙娘原设脸型：9 张透明 PNG。聊天用原直链已改为 128×128，512×512 原图完整保留；其余保留 V1 作补充。
 
+- V2 高清原图：[archive/v2/stickers](archive/v2/stickers/)
 - 全部原版原图及原索引： [archive/v1](archive/v1/)
 - 机器可读索引：[index.json](index.json)
 
